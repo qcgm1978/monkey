@@ -150,7 +150,7 @@ function getParentElement(element) {
                 const tagName = parentToHide.tagName.toLowerCase();
                 const id = parentToHide.id ? `#${parentToHide.id}` : '';
                 const className = parentToHide.className ? `.${parentToHide.className.split(' ').join('.')}` : '';
-                log(`隐藏元素: ${tagName}${id}${className} (包含关键词的最近父元素)`);
+                // log(`隐藏元素: ${tagName}${id}${className} (包含关键词的最近父元素)`);
             }
         });
         
@@ -161,11 +161,11 @@ function getParentElement(element) {
      * 初始化函数
      */
     function init() {
-        log('脚本已加载，开始检测页面元素');
+        // log('脚本已加载，开始检测页面元素');
         
         // 初始扫描
         const initialHidden = hideElementsWithKeyword();
-        log(`初始扫描完成，隐藏了 ${initialHidden} 个包含关键词的元素`);
+        // log(`初始扫描完成，隐藏了 ${initialHidden} 个包含关键词的元素`);
         
         // 设置MutationObserver监控动态内容加载
         const observer = new MutationObserver((mutations) => {
@@ -188,7 +188,7 @@ function getParentElement(element) {
                 setTimeout(() => {
                     const hiddenCount = hideElementsWithKeyword();
                     if (hiddenCount > 0) {
-                        log(`动态内容更新后，隐藏了 ${hiddenCount} 个包含关键词的元素`);
+                        // log(`动态内容更新后，隐藏了 ${hiddenCount} 个包含关键词的元素`);
                     }
                 }, 100);
             }
@@ -204,7 +204,7 @@ function getParentElement(element) {
         // 开始观察body的变化
         if (document.body) {
             observer.observe(document.body, observerOptions);
-            log('已设置动态监控，持续检测新加载的内容');
+            // log('已设置动态监控，持续检测新加载的内容');
         }
     }
 
