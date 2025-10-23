@@ -1,0 +1,18 @@
+{
+  "name": "tampermonkey-scripts-manager",
+  "version": "1.0.0",
+  "description": "管理和组织Chrome扩展Tampermonkey的用户脚本",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node scripts/build.js",
+    "list": "node scripts/list.js"
+  },
+  "keywords": ["tampermonkey", "userscripts", "chrome-extension"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5"
+  }
+}
